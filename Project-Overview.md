@@ -12,7 +12,7 @@ This project aims to monitor the status of the vehicle in real time and continuo
 5. Interface MPU6050 sensor with Raspberry Pi using I2c.
 
 ## Project Motivation
-For all our assignments we have used QEMU. Thus, for our final project, we want to implement client-server communication between two hardware platforms and these hardware platforms must have a custom Linux distribution Image made by Yocto. Additionally, we also want to implement I2C driver in the Yocto Build system.
+For all our assignments we have used QEMU. Thus, for our final project, we want to implement client-server communication between two hardware platforms and these hardware platforms must have a custom Linux distribution Image made by Yocto. Additionally, we also want to implement I2C driver and GPIO driver in the Yocto Build system.
 
 ## Block Diagram
 
@@ -42,11 +42,9 @@ No Shared material as of now.
 
 # Source Code Organization
 
-Yocto Repository will be hosted at [TBD]
+Yocto Repository will be hosted at [Yocto Repo](https://github.com/cu-ecen-aeld/final-project-bala9248)
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Application code will be hosted in in a repository at [TBD]
 
 # Group Overview
 
