@@ -62,4 +62,4 @@ Shreyan Prabhu (Embedded SW Developer):
 
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule Link](https://github.com/cu-ecen-aeld/final-project-bala9248/wiki/Project-Schedule)
