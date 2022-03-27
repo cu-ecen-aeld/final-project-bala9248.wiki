@@ -13,7 +13,10 @@ This project aims to monitor the status of the vehicle in real time and continuo
 
 ## Project Motivation
 For all our assignments we have used QEMU. Thus, for our final project, we want to implement client-server communication between two hardware platforms and these hardware platforms must have a custom Linux distribution Image made by Yocto. Additionally, we also want to implement I2C driver in the Yocto Build system.
- 
+
+## Block Diagram
+
+
 # Target Build System
 We plan to use Yocto for both Client and Server Raspberry Pis.
 
