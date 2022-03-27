@@ -1,42 +1,64 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
+# Vehicle Monitoring System
 
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+## Project Definition
+This project aims to monitor the status of the vehicle in real time and continuously transmit data from the server to the client. The transmitted data includes the vehicles attitude measured using the MPU 6050 sensor (i2c) and the room temperature, humidity, and tire pressure measured using the BME280 sensor(i2c). Sensor data from the server will be sent to the client and the data will be displayed on the terminal and LEDs will be used to indicate the vehicle status.
 
+## Project Goals
+1. Build a Embedded Linux Image using Yocto.\
+2. Implement client-server communication to transfer sensor data using Socket Programming.\
+3. Implement I2C driver.\
+4. Interface BME280 sensor with Raspberry Pi using I2C.\
+5. Interface MPU6050 sensor with Raspberry Pi using I2c.\ 
+
+## Project Motivation
+For all our assignments we have used QEMU. Thus, for our final project, we want to implement client-server communication between two hardware platforms and these hardware platforms must have a custom Linux distribution Image made by Yocto. Additionally, we also want to implement I2C driver in the Yocto Build system.
+ 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+We plan to use Yocto for both Client and Server Raspberry Pis.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently Supported Hardware.
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+2 x Raspberry Pi 0 shall be used for client side and server side.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+1. [BME280 driver](https://github.com/fm4dd/pi-bme280)
+2. [libgpiod for LEDs](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+1. Aesdsocket application for server communication/
+2. Configuring and deploying Yocto/
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+1. Socket Communication between server RPi and client RPi/
+2. Yocto implementation for RPi/
+3. I2C interface./
+4. GPIO interface./
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
+No Shared material as of now.
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Yocto Repository will be hosted at [TBD]
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
 We request X additional repositories for application Y and Z.
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
-TBD: list members. List high level role in the project for each member
+Balapranesh Elango (Embedded SW Developer):\
+1. Server side board bring-up with Yocto.\
+2. MPU6050 sensor interface using I2C.\
+3. IPC for sending data to server program.\
+
+
+Shreyan Prabhu (Embedded SW Developer):\
+1. Client side board bring-up with Yocto.\
+2. BME280 sensor interface using I2C.\
+3. Data processing and Client Application.\
+
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
