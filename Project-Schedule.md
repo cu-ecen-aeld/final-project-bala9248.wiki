@@ -14,5 +14,5 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Bala            | [Yocto Environment Setup for Server](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
+| Sprint 1     | :heavy_plus_sign:  | Bala            | [Yocto Environment setup for Server](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/1)|
 | Sprint 1     |   :heavy_plus_sign:      | Shreyan             | [Yocto Environment Setup for Client](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
