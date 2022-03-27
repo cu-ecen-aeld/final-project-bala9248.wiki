@@ -15,4 +15,4 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :x:  | Bala            | [Yocto Environment setup for Server](https://github.com/cu-ecen-aeld/final-project-bala9248/issues/1)|
-| Sprint 1     |   :x:    | Shreyan             | [Yocto Environment Setup for Client](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
+| Sprint 1     |   :x:    | Shreyan             | Add Link |
