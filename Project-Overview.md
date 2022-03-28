@@ -11,6 +11,7 @@ This project aims to monitor the status of the vehicle in real time and continuo
 4. Interface BME280 sensor with Raspberry Pi using I2C.
 5. Interface MPU6050 sensor with Raspberry Pi using I2C.
 6. Implement GPIO driver.
+7. Interfacing GPS for real time location / Camera for drowsiness detection / LCD for displaying real-time data in addition to LEDs (Stretched Goals)
 
 ## Project Motivation
 For all our assignments we have used QEMU. Thus, for our final project, we want to implement client-server communication between two hardware platforms and these hardware platforms must have a custom Linux distribution Image made by Yocto. Additionally, we also want to implement I2C driver and GPIO driver in the Yocto Build system.
