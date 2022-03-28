@@ -44,7 +44,7 @@ No Shared material as of now.
 
 Yocto Repository will be hosted at [Yocto Repo](https://github.com/cu-ecen-aeld/final-project-bala9248)
 
-Application code will be hosted in in a repository at [TBD]
+Application code will be hosted in a repository at [Application Code Repo](https://github.com/cu-ecen-aeld/final-project-shreyan-collab)
 
 # Group Overview
 
