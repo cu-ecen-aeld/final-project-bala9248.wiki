@@ -45,9 +45,11 @@ No Shared material as of now.
 
 # Source Code Organization
 
-Yocto Repository will be hosted at [Yocto Repo](https://github.com/cu-ecen-aeld/final-project-bala9248)
+Yocto Repository for server will be hosted at [Yocto Server Repo](https://github.com/cu-ecen-aeld/final-project-bala9248)
 
-Application code will be hosted in a repository at [Application Code Repo](https://github.com/cu-ecen-aeld/final-project-shreyan-collab)
+Yocto Repository for client will be hosted at [Yocto Client Repo](https://github.com/cu-ecen-aeld/final-project-shreyan-collab)
+
+Application code and Socket Communication code will be hosted at [Application Code Repo](https://github.com/cu-ecen-aeld/Finalproject-Shreyan-Bala-shared)
 
 # Group Overview
 
