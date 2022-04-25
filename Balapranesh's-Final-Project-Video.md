@@ -6,8 +6,10 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
-High-level overview of the project\ 
-Tasks accomplished by me in each sprint\
+High-level overview of the project
+ 
+Tasks accomplished by me in each sprint
+
 The project working demonstration:\
  1. Obtaining sensor data and sending the sensor data over a message queue to the server\
  2. Server obtaining sensor data over a message queue and sending this sensor data to the client\
