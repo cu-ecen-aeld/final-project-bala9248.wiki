@@ -37,3 +37,5 @@ The most important topics I learned from this project were:
 
 4. Interfacing sensors without much debug tools available in the target environment. 
 
+5. I learnt about scrum practices, issues tracking on github, and markdown language. 
+
