@@ -20,13 +20,20 @@ Challenges faced and lessons learned
 ## Challenges
 My most difficult challenge when implementing this project were:
 
-Challenge 1
-Challenge 2
-...
+1. Not having a keyboard made me use the RPi as an headless embedded system. I had to workaround and create a script that run on boot time and brings up wifi so that I can SSH into the RPi.
+
+2. Sensor integration was difficult without the debug tools in the target system that are usually used present in an IDE.
+
+3. The OLED was not working for a long time. I though that this was a software issue and was debugging the software only but I later found out that it was a hardware issue.
+
 ## Lessons Learned
 The most important topics I learned from this project were:
 
-Lesson 1
-Lesson 2
-...
-© 2022 GitHub, I
+1. Building a custom embedded linux image using yocto.
+
+2. Adding I2C and GPIO support to this custom image using yocto.
+
+3. Message queue implementation for IPC between two processes.
+
+4. Interfacing sensors without much debug tools available in the target environment. 
+
